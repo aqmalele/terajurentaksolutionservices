@@ -476,3 +476,38 @@ footer {
     font-size: 11px;
   }
 }
+/* Susunan Hero Teks + Logo */
+.hero-split {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.hero-content {
+  flex: 1;
+}
+
+.hero-logo {
+  flex-shrink: 0;
+}
+
+.hero-logo img {
+  width: 260px;          /* Ubah nombor ni kalau nak besar/kecil lagi */
+  max-width: 100%;
+  height: auto;
+  border-radius: 16px;   /* Bucu melengkung sikit, buang kalau nak tajam */
+  display: block;
+}
+
+/* Bila buka kat telefon, logo turun ke bawah / atas teks dengan kemas */
+@media (max-width: 768px) {
+  .hero-split {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-logo img {
+    width: 180px;
+  }
+}
