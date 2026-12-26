@@ -476,38 +476,42 @@ footer {
     font-size: 11px;
   }
 }
-/* Susunan Hero Teks + Logo */
-.hero-split {
+
+/* Susunan Tajuk Hero + Logo Sebaris */
+.hero-inner {
+  max-width: 900px; /* Bagi ruang lebih supaya logo & tajuk tak berhimpit */
+}
+
+.hero-title-row {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 40px;
+  gap: 24px;
+  margin: 18px 0 14px;
 }
 
-.hero-content {
-  flex: 1;
+.hero-title-row h1 {
+  margin: 0; /* Buang margin asal supaya sejajar elok dengan logo */
 }
 
-.hero-logo {
+.hero-title-logo {
+  width: 110px;          /* Ubah nombor ni kalau nak besar/kecil */
+  height: 110px;
+  object-fit: cover;
+  border-radius: 12px;
   flex-shrink: 0;
+  background: #252830;
 }
 
-.hero-logo img {
-  width: 260px;          /* Ubah nombor ni kalau nak besar/kecil lagi */
-  max-width: 100%;
-  height: auto;
-  border-radius: 16px;   /* Bucu melengkung sikit, buang kalau nak tajam */
-  display: block;
-}
-
-/* Bila buka kat telefon, logo turun ke bawah / atas teks dengan kemas */
-@media (max-width: 768px) {
-  .hero-split {
+/* Bila buka kat telefon */
+@media (max-width: 760px) {
+  .hero-title-row {
     flex-direction: column;
-    text-align: center;
+    align-items: flex-start;
+    gap: 14px;
   }
 
-  .hero-logo img {
-    width: 180px;
+  .hero-title-logo {
+    width: 80px;
+    height: 80px;
   }
 }
